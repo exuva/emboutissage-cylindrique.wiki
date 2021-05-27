@@ -8,6 +8,7 @@ Phase 1 : poinçon et serre-flan sont relevés. La tôle, préalablement graiss�
 <br/>Phase 3 : le poinçon descend et déforme la tôle de façon plastique en l’appliquant contre le fond de la matrice.
 <br/>Phase 4 : le poinçon et le serre-flan se relèvent : la pièce conserve la forme acquise (limite d’élasticité dépassée).
 <br/>Phase 5 : on procède au « détourage » de la pièce, c’est-à-dire à l’élimination des parties devenues inutiles.(essentiellement les parties saisies par le serre-flan).
+<br/>
 ![image](https://user-images.githubusercontent.com/84912528/119859101-5bc83d00-bf15-11eb-8bb0-ea04df5e7210.png)![image](https://user-images.githubusercontent.com/84912528/119859111-5e2a9700-bf15-11eb-9f79-b03c6a64fd1b.png)![image](https://user-images.githubusercontent.com/84912528/119859119-5ff45a80-bf15-11eb-94fe-e98a727a9f3f.png)![image](https://user-images.githubusercontent.com/84912528/119859138-64b90e80-bf15-11eb-9934-aded4c828f33.png)
 
 
